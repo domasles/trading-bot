@@ -13,4 +13,4 @@ def run_bot(tickers: list[str]) -> None:
 
 
 if __name__ == "__main__":
-    run_bot(["AAPL", "MSFT"])
+    run_bot(["Apple", "Microsoft", "Alphabet", "Nvidia", "Tesla", "Shopify"])
